@@ -8,7 +8,7 @@
 - Ціль / target: Intel HD 520 · 1920×1080 · 60 FPS
 - Стан / status: work in progress
 
-## Проєкти / Projects
+## Проекти / Projects
 
 | | |
 |---|---|
